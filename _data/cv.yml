@@ -138,6 +138,12 @@ cv:
         releaseDate: 外审中
         summary: 本人第三篇论文，目前还在外审中
 
+      - title: "See Before Reasoning: Decoupled Spatio-Temporal Distillation for Video Language Models"
+        authors:
+          - ZHU Zhengdao
+        publisher: ICML 2027
+        releaseDate: 投稿中
+
     Skills:
       - name: Computer Science 
         level: Master
