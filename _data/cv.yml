@@ -30,7 +30,7 @@ cv:
         studyType: Master
         start_date: 2027
         end_date: 2030
-      
+
       - institution: Central China Normal University
         location: WuHan, China
         url: https://www.ccnu.edu.cn/
@@ -38,7 +38,6 @@ cv:
         studyType: bachelor
         start_date: 2023
         end_date: 2027
-
 
       #- institution: Eidgenössische Technische Hochschule
       #  location: Zurich, Switzerland
@@ -102,49 +101,8 @@ cv:
         awarder: 全球校园人工智能算法精英大赛组委会
         summary: 这是我本科期间参与的最后一个比赛，此后全身心投入科研项目当中。
 
-    Publications:
-      - title: Jailbreak Detection for Large Language Model Based on Deep Semantic Mining
-        authors:
-          - ZHU Zhengdao
-        publisher: 信息网络安全(CCF-T3)
-        releaseDate: 2025-09-10
-        url: http://netinfo-security.org/CN/10.3969/j.issn.1671-1122.2025.09.006
-        summary: 本人第一篇论文，导师为第一作者，很荣幸能发表在CCF-T3级期刊上。
-
-      - title: 基于隐写术的指纹索引劫持防御方法
-        authors:
-          - 刘会
-          - 杜红琴
-          - 朱正道
-          - 等
-        publisher: 软件学报 (CCF T1)
-        releaseDate: 2026
-        summary: 已接受。
-
-      - title: 基于隐写术的指纹劫持防御方法、系统、设备及存储介质
-        authors:
-          - 刘会
-          - 杜红琴
-          - 朱正道
-          - 王敬华
-        publisher: 中国专利申请
-        releaseDate: 2025-11-18
-        summary: 申请号 CN202510911859.6。
-
-      - title: Agent-Driven Multi-Semantic Fusion for Jailbreak Prompt Detection in Large Language Models
-        authors:
-          - ZHU Zhengdao
-        publisher: MIA
-        releaseDate: 外审中
-        summary: 本人第三篇论文，目前还在外审中
-
-      - title: "See Before Reasoning: Decoupled Spatio-Temporal Distillation for Video Language Models"
-        authors:
-          - ZHU Zhengdao
-        releaseDate: In Preparation
-
     Skills:
-      - name: Computer Science 
+      - name: Computer Science
         level: Master
         icon: fa-solid fa-hashtag
         keywords: "Python, Pytorch"

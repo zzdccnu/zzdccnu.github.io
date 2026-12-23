@@ -4,7 +4,7 @@
 
 title: Koishi
 first_name: jinchen
-middle_name: 
+middle_name:
 last_name: feng
 contact_note: >
   zhuzhengdao@mails.ccnu.edu
@@ -355,8 +355,9 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  # BibTeX parses a Chinese name without spaces as a single family name.
+  last_name: [Zhu, 朱正道]
+  first_name: [Zhengdao, ""]
 
   style: apa
   locale: en
